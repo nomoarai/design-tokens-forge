@@ -1,0 +1,28 @@
+{
+  "name": "Acme",
+  "color": {
+    "primary": "#2D6CDF",
+    "secondary": "#7C3AED",
+    "ink": "#11161D",
+    "surface": "#FFFFFF",
+    "muted": "#6B7280"
+  },
+  "typography": {
+    "font-sans": "Inter, system-ui, sans-serif",
+    "font-mono": "JetBrains Mono, monospace",
+    "scale-body": "16px",
+    "scale-heading": "32px"
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "40px"
+  },
+  "radius": {
+    "sm": "4px",
+    "md": "8px",
+    "pill": "999px"
+  }
+}
