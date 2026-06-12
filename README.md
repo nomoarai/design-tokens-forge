@@ -58,7 +58,7 @@ python3 -m design_tokens_forge brand.example.json --out dist
 No install required. Clone and run:
 
 ```bash
-git clone https://github.com/<your-username>/design-tokens-forge.git
+git clone https://github.com/nomoarai/design-tokens-forge.git
 cd design-tokens-forge
 python3 -m design_tokens_forge brand.example.json --out dist
 ```
